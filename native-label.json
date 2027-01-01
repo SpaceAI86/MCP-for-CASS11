@@ -1,0 +1,38 @@
+{
+  "layer": "DGX",
+  "text": "10.0",
+  "style": "正等线体",
+  "alignment": 4,
+  "height": 1.0,
+  "scale": 0.8,
+  "rotation": 4.71238898038469,
+  "center": [
+    150.0,
+    25.0,
+    10.000001
+  ],
+  "xdata": [
+    [
+      1001,
+      1000
+    ],
+    [
+      "SOUTH",
+      "201200"
+    ]
+  ],
+  "fit": [
+    {
+      "kind": "AcDb2dPolyline",
+      "fit": 3,
+      "length": 59.344085677122116,
+      "closed": false
+    },
+    {
+      "kind": "AcDb2dPolyline",
+      "fit": 3,
+      "length": 82.94365739077745,
+      "closed": true
+    }
+  ]
+}

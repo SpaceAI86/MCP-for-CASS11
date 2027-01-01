@@ -1,0 +1,493 @@
+[
+  {
+    "type": "AcDbBlockReference",
+    "layer": "GCD",
+    "xyz": [
+      100.0,
+      100.0,
+      10.0
+    ],
+    "name": "gc200",
+    "z": null,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000,
+        1000
+      ],
+      [
+        "SOUTH",
+        "202101",
+        "A"
+      ]
+    ],
+    "closed": null
+  },
+  {
+    "type": "AcDbBlockReference",
+    "layer": "GCD",
+    "xyz": [
+      110.0,
+      100.0,
+      20.0
+    ],
+    "name": "gc200",
+    "z": null,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000,
+        1000
+      ],
+      [
+        "SOUTH",
+        "202101",
+        "B"
+      ]
+    ],
+    "closed": null
+  },
+  {
+    "type": "AcDbBlockReference",
+    "layer": "GCD",
+    "xyz": [
+      110.0,
+      110.0,
+      20.0
+    ],
+    "name": "gc200",
+    "z": null,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000,
+        1000
+      ],
+      [
+        "SOUTH",
+        "202101",
+        "C"
+      ]
+    ],
+    "closed": null
+  },
+  {
+    "type": "AcDbBlockReference",
+    "layer": "GCD",
+    "xyz": [
+      100.0,
+      110.0,
+      10.0
+    ],
+    "name": "gc200",
+    "z": null,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000,
+        1000
+      ],
+      [
+        "SOUTH",
+        "202101",
+        "D"
+      ]
+    ],
+    "closed": null
+  },
+  {
+    "type": "AcDbBlockReference",
+    "layer": "GCD",
+    "xyz": [
+      105.0,
+      105.0,
+      15.0
+    ],
+    "name": "gc200",
+    "z": null,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000,
+        1000
+      ],
+      [
+        "SOUTH",
+        "202101",
+        "E"
+      ]
+    ],
+    "closed": null
+  },
+  {
+    "type": "AcDb3dPolyline",
+    "layer": "SJW",
+    "xyz": [
+      105.0,
+      105.0,
+      15.0,
+      110.0,
+      100.0,
+      20.0,
+      110.0,
+      110.0,
+      20.0
+    ],
+    "name": null,
+    "z": null,
+    "color": 256,
+    "data": [
+      null,
+      null
+    ],
+    "closed": true
+  },
+  {
+    "type": "AcDb3dPolyline",
+    "layer": "SJW",
+    "xyz": [
+      105.0,
+      105.0,
+      15.0,
+      100.0,
+      100.0,
+      10.0,
+      110.0,
+      100.0,
+      20.0
+    ],
+    "name": null,
+    "z": null,
+    "color": 256,
+    "data": [
+      null,
+      null
+    ],
+    "closed": true
+  },
+  {
+    "type": "AcDb3dPolyline",
+    "layer": "SJW",
+    "xyz": [
+      100.0,
+      110.0,
+      10.0,
+      105.0,
+      105.0,
+      15.0,
+      110.0,
+      110.0,
+      20.0
+    ],
+    "name": null,
+    "z": null,
+    "color": 256,
+    "data": [
+      null,
+      null
+    ],
+    "closed": true
+  },
+  {
+    "type": "AcDb3dPolyline",
+    "layer": "SJW",
+    "xyz": [
+      100.0,
+      110.0,
+      10.0,
+      100.0,
+      100.0,
+      10.0,
+      105.0,
+      105.0,
+      15.0
+    ],
+    "name": null,
+    "z": null,
+    "color": 256,
+    "data": [
+      null,
+      null
+    ],
+    "closed": true
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      101.0,
+      100.0,
+      101.0,
+      101.0,
+      101.0,
+      109.0,
+      101.0,
+      110.0
+    ],
+    "name": null,
+    "z": 11.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      102.0,
+      100.0,
+      102.0,
+      102.0,
+      102.0,
+      108.0,
+      102.0,
+      110.0
+    ],
+    "name": null,
+    "z": 12.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      103.0,
+      100.0,
+      103.0,
+      103.0,
+      103.0,
+      107.0,
+      103.0,
+      110.0
+    ],
+    "name": null,
+    "z": 13.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      104.0,
+      100.0,
+      104.0,
+      104.0,
+      104.0,
+      106.0,
+      104.0,
+      110.0
+    ],
+    "name": null,
+    "z": 14.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      105.0,
+      100.0,
+      105.0,
+      105.0,
+      105.0,
+      110.0
+    ],
+    "name": null,
+    "z": 15.0,
+    "color": 3,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201102"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      106.0,
+      100.0,
+      106.0,
+      104.0,
+      106.0,
+      106.0,
+      106.0,
+      110.0
+    ],
+    "name": null,
+    "z": 16.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      107.0,
+      100.0,
+      107.0,
+      103.0,
+      107.0,
+      107.0,
+      107.0,
+      110.0
+    ],
+    "name": null,
+    "z": 17.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      108.0,
+      100.0,
+      108.0,
+      102.0,
+      108.0,
+      108.0,
+      108.0,
+      110.0
+    ],
+    "name": null,
+    "z": 18.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      109.0,
+      100.0,
+      109.0,
+      101.0,
+      109.0,
+      109.0,
+      109.0,
+      110.0
+    ],
+    "name": null,
+    "z": 19.0,
+    "color": 256,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201101"
+      ]
+    ],
+    "closed": false
+  },
+  {
+    "type": "AcDbPolyline",
+    "layer": "DGX",
+    "xyz": [
+      110.0,
+      100.0,
+      110.0,
+      110.0
+    ],
+    "name": null,
+    "z": 20.0,
+    "color": 3,
+    "data": [
+      [
+        1001,
+        1000
+      ],
+      [
+        "SOUTH",
+        "201102"
+      ]
+    ],
+    "closed": false
+  }
+]
